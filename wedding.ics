@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sharon & Felix//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:wedding-20271009@deisternet.de
+DTSTAMP:20261206T180000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Sharon & Felix's Wedding
+LOCATION:Zuri - Beachfront Boutique Hotel\, Watamu\, Kenya
+DESCRIPTION:A table by the sea. We can't wait to celebrate with you in Watamu!
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
